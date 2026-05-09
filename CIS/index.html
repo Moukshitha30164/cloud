@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartMarket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LANDING SECTION -->
+<section class="hero">
+    <h1>Welcome to SmartMarket</h1>
+    <p>Scroll down to explore products</p>
+</section>
+
+<!-- NAVIGATION LINE -->
+<nav class="category-bar">
+    <div class="profile" id="profileBox">
+        👤 <span id="profileText">Login</span>
+    </div>
+
+    <ul>
+        <li>Electronics</li>
+        <li>Fashion</li>
+        <li>Home</li>
+        <li>Books</li>
+        <li>Sports</li>
+    </ul>
+</nav>
+
+<!-- PRODUCTS SECTION -->
+<section class="products">
+
+    <div class="product" onclick="showDetails('Phone')">
+        <img src="YOUR_IMAGE_HERE_1.jpg">
+        <p>Smart Phone</p>
+    </div>
+
+    <div class="product" onclick="showDetails('Shoes')">
+        <img src="YOUR_IMAGE_HERE_2.jpg">
+        <p>Shoes</p>
+    </div>
+
+    <div class="product" onclick="showDetails('Chair')">
+        <img src="YOUR_IMAGE_HERE_3.jpg">
+        <p>Chair</p>
+    </div>
+
+</section>
+
+<!-- DETAILS SECTION -->
+<section class="details" id="detailsSection">
+    <h2 id="productTitle"></h2>
+    <p id="productDescription"></p>
+
+    <label>
+        <input type="checkbox"> ❤️ I Like This
+    </label>
+
+    <h3>Related Suggestions:</h3>
+    <ul id="suggestions"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
